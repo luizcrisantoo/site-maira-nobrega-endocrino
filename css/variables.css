@@ -1,0 +1,9 @@
+/* Paleta da Dra. Maíra: rosé do podcast */
+:root {
+  --brand: #8a3b4f; --brand-strong: #743242; --brand-deep: #5b2734; --gold: #f6e4e6; --accent: #bf939e; --wine: #271116; --wine-deep: #1c0c10;
+  --bg-1: #fdfafa; --bg-2: #fbf3f4; --bg-3: #f8e9eb; --bg-4: #743242; --bg-5: #662c3a; --bg-6: #5b2734; --bg-7: #451e28;
+  --text: #2b1f22; --text-muted: #624e54; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9ecee; --line: #faf2f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
